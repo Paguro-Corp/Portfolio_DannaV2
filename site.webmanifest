@@ -1,0 +1,20 @@
+{
+  "name": "Danna — AI Creator & Creative Production Portfolio",
+  "short_name": "Danna — AI Creator",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#1c1c1c",
+  "theme_color": "#1c1c1c",
+  "icons": [
+    {
+      "src": "assets/meta/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "assets/meta/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}

@@ -1,0 +1,348 @@
+{
+  "site": {
+    "title": "Danna — AI Creator & Creative Production Portfolio",
+    "description": "Portfolio of Danna, AI creator and creative producer: AI commercial films, cinematic product advertising, consistent characters, editorial visuals and campaign production.",
+    "lang": "en",
+    "url": "https://paguro-corp.github.io/Portfolio_DannaV2/",
+    "themeColor": "#1c1c1c"
+  },
+  "master": "../../Portfolio_Upwork_V3/04_Master_Editable",
+  "videoSources": "../../Portfolio_Upwork_V3/03_Video_Source_Files",
+  "nav": [
+    { "label": "About Me", "href": "#about-me" },
+    { "label": "Values", "href": "#values" },
+    { "label": "Services", "href": "#services" },
+    { "label": "Selected Work", "href": "#selected-work" },
+    { "label": "Contact", "href": "#contact" }
+  ],
+  "videos": {
+    "cover": {
+      "source": "11A_Automotive__V04_original.mp4", "start": 27.1333, "duration": 19.2, "fade": true,
+      "renditions": [{ "w": 1942, "h": 1080, "crf": 20, "maxrate": "6500k" }, { "w": 1280, "h": 712, "crf": 22, "maxrate": "3200k" }],
+      "label": "Opening film: AI automotive concept film, 19-second excerpt"
+    },
+    "automotive": {
+      "source": "11A_Automotive__V04_original.mp4",
+      "renditions": [{ "w": 1942, "h": 1080, "crf": 22, "maxrate": "5000k" }, { "w": 1280, "h": 712, "crf": 23, "maxrate": "2800k" }],
+      "label": "Cinematic Automotive Storytelling, AI concept film, 1 minute 15 seconds"
+    },
+    "campaign": {
+      "source": "11B_Concept_to_Campaign__V03_original.mp4", "copy": true,
+      "label": "From Concept to Campaign, AI concept film, 43 seconds"
+    },
+    "product": {
+      "source": "13_Consumer_Product__V02_original.webm", "keepWebm": true,
+      "renditions": [{ "w": 640, "h": 640, "crf": 18, "maxrate": "4000k" }],
+      "label": "Consumer Product Advertising, spec commercial, 15 seconds"
+    }
+  },
+  "sections": [
+    {
+      "key": "cover", "id": "home", "svg": "P01_portada_VIDEO.svg", "title": "Portfolio — AI creator",
+      "hide": [4, 5, 6, 7, 11, 12, 13, 14, 17],
+      "blocks": [
+        { "k": "unit", "r": [1, 2, 3], "video": { "ref": 2, "name": "cover", "hero": true }, "cls": "hero-media", "a": "fade" },
+        { "k": "unit", "tag": "h1", "r": [8, 9, 10, 15, 16], "cls": "hero-title", "a": "hero" },
+        { "k": "text", "tag": "p", "r": [18, 19], "cls": "hero-credits", "a": "rise",
+          "links": { "19": { "match": "FULL FILM ON PAGE 11A", "href": "#commercial-videos" } } }
+      ]
+    },
+    {
+      "key": "about", "id": "about-me", "svg": "P02_about_me.svg", "title": "About me",
+      "hide": [2, 5, 6, 7, 8, 20, 21],
+      "tones": [[0, 564, "dark"], [564, 714, "light"]],
+      "blocks": [
+        { "k": "text", "tag": "h2", "r": [9], "a": "title-left" },
+        { "k": "text", "tag": "div", "r": [10, 11, 12], "a": "rise" },
+        { "k": "unit", "r": [3], "m": { "bleed": true }, "a": "mask-left", "par": 0.035 },
+        { "k": "text", "tag": "div", "r": [13, 14], "cls": "indent", "a": "rise" },
+        { "k": "text", "tag": "p", "r": [15, 16, 17, 18, 19], "cls": "claims", "m": { "band": "#ebebeb" }, "a": "words" }
+      ]
+    },
+    {
+      "key": "values", "id": "values", "svg": "P03_produccion_vs_ia.svg", "title": "Traditional production vs. AI production",
+      "hide": [6, 7],
+      "blocks": [
+        { "k": "unit", "r": [2, 8, 9, 10, 11], "m": { "bleed": true }, "a": "wipe" },
+        { "k": "text", "tag": "h2", "r": [3], "a": "title" },
+        { "k": "text", "tag": "p", "r": [4], "a": "rise" },
+        { "k": "text", "tag": "p", "r": [5], "a": "rise" },
+        { "k": "unit", "r": [12, 13, 14, 15, 16, 17], "m": { "w": "46%" }, "a": "fade" }
+      ]
+    },
+    {
+      "key": "services", "id": "services", "svg": "P04_what_i_do.svg", "title": "What I do",
+      "hide": [16, 17],
+      "blocks": [
+        { "k": "text", "tag": "p", "r": [21], "cls": "kicker", "a": "fade" },
+        { "k": "text", "tag": "h2", "r": [8], "a": "title" },
+        { "k": "text", "tag": "p", "r": [9], "a": "rise" },
+        { "k": "text", "tag": "div", "r": [18, 19, 20], "cls": "dash-head", "a": "rise" },
+        { "k": "group", "tag": "ul", "cls": "toolkit", "a": "stagger", "items": [
+          { "k": "group", "tag": "li", "cls": "toolkit-row", "r": [22, 23, 24], "items": [
+            { "k": "unit", "r": [25, 26], "cls": "tool" }, { "k": "unit", "r": [27, 28], "cls": "tool" }, { "k": "unit", "r": [29, 30], "cls": "tool" },
+            { "k": "unit", "r": [31, 32], "cls": "tool" }, { "k": "unit", "r": [33, 34], "cls": "tool" } ] },
+          { "k": "group", "tag": "li", "cls": "toolkit-row", "r": [35, 36, 37], "items": [
+            { "k": "unit", "r": [38, 39], "cls": "tool" }, { "k": "unit", "r": [40, 41], "cls": "tool" }, { "k": "unit", "r": [42, 43], "cls": "tool" },
+            { "k": "unit", "r": [44, 45], "cls": "tool" } ] },
+          { "k": "group", "tag": "li", "cls": "toolkit-row", "r": [46, 47, 48], "items": [
+            { "k": "unit", "r": [49, 50], "cls": "tool" }, { "k": "unit", "r": [51, 52], "cls": "tool" }, { "k": "unit", "r": [53, 54], "cls": "tool" },
+            { "k": "unit", "r": [55, 56], "cls": "tool" }, { "k": "unit", "r": [57, 58], "cls": "tool" }, { "k": "unit", "r": [59, 60], "cls": "tool" } ] },
+          { "k": "group", "tag": "li", "cls": "toolkit-row", "r": [61, 62, 63, 68], "items": [
+            { "k": "unit", "r": [64, 65], "cls": "tool" }, { "k": "unit", "r": [66, 67], "cls": "tool" } ] }
+        ] },
+        { "k": "group", "tag": "ul", "cls": "pills", "a": "stagger", "items": [
+          { "k": "link", "tag": "li", "r": [2, 10], "href": "#commercial-videos" },
+          { "k": "link", "tag": "li", "r": [3, 11], "href": "#bold-product-concepts" },
+          { "k": "link", "tag": "li", "r": [4, 12], "href": "#selected-work" },
+          { "k": "link", "tag": "li", "r": [5, 13], "href": "#concept-to-campaign" },
+          { "k": "link", "tag": "li", "r": [6, 14], "href": "#product-advertising" },
+          { "k": "link", "tag": "li", "r": [7, 15], "href": "#magazine-covers" }
+        ] }
+      ]
+    },
+    {
+      "key": "characters", "id": "selected-work", "svg": "P05_consistent_characters.svg", "title": "Consistent characters. Realistic AI models.",
+      "hide": [17, 18],
+      "blocks": [
+        { "k": "text", "tag": "p", "r": [19], "cls": "kicker", "a": "fade" },
+        { "k": "text", "tag": "h2", "r": [10, 11], "a": "title-right" },
+        { "k": "unit", "r": ["g:v7_marco_polaroid_retrato_con_clip"], "m": { "w": "88%", "align": "center" }, "a": "tilt", "par": 0.04 },
+        { "k": "text", "tag": "p", "r": [15], "a": "rise" },
+        { "k": "text", "tag": "p", "r": [16], "a": "rise" },
+        { "k": "unit", "r": [20, 21, 22, 23], "m": { "w": "52%" }, "a": "fade" },
+        { "k": "group", "cls": "mgrid3", "a": "stagger", "items": [
+          { "k": "unit", "r": [4, 14] }, { "k": "unit", "r": [3, 13] }, { "k": "unit", "r": [2, 12] } ] },
+        { "k": "text", "tag": "p", "r": [24, 25], "cls": "dash-head", "a": "fade" },
+        { "k": "unit", "r": [26, 27, 28], "a": "mask-up" }
+      ]
+    },
+    {
+      "key": "bold", "id": "bold-product-concepts", "svg": "P07a_joyeria.svg", "title": "Bold product concepts, crafted with cinematic detail",
+      "hide": [9, 10],
+      "blocks": [
+        { "k": "text", "tag": "p", "r": [11], "cls": "kicker", "a": "fade" },
+        { "k": "text", "tag": "h2", "r": [5], "a": "title" },
+        { "k": "chip", "r": [4, 6], "a": "fade" },
+        { "k": "text", "tag": "p", "r": [7], "a": "rise" },
+        { "k": "unit", "r": [2], "a": "mask-up", "par": 0.03 },
+        { "k": "unit", "r": [3], "m": { "w": "72%", "align": "end" }, "a": "mask-down" },
+        { "k": "text", "tag": "p", "r": [8], "a": "rise" },
+        { "k": "unit", "r": [12, 13, 14, 15], "m": { "w": "32%" }, "a": "fade" }
+      ]
+    },
+    {
+      "key": "series", "id": "from-one-idea-to-a-full-series", "svg": "P07b_lookbook.svg", "title": "From one idea to a full series",
+      "hide": [28, 29],
+      "blocks": [
+        { "k": "text", "tag": "p", "r": [20], "a": "rise" },
+        { "k": "unit", "r": [10, 11, 12, 13, 14], "a": "fade-scale" },
+        { "k": "unit", "r": [1, 21], "a": "mask-up", "par": 0.04 },
+        { "k": "text", "tag": "h2", "r": [22], "a": "title" },
+        { "k": "group", "cls": "mgrid2 stills", "a": "stagger", "deco": [15, 16, 17, 18, 19], "items": [
+          { "k": "unit", "r": [23, 2] }, { "k": "unit", "r": [24, 3] }, { "k": "unit", "r": [25, 4] }, { "k": "unit", "r": [26, 5] } ] },
+        { "k": "text", "tag": "p", "r": [27], "a": "rise" }
+      ]
+    },
+    {
+      "key": "magazine", "id": "magazine-covers", "svg": "P07c_accesorios.svg", "title": "Products styled like magazine covers",
+      "hide": [10, 11],
+      "blocks": [
+        { "k": "text", "tag": "h2", "r": [4], "a": "track" },
+        { "k": "text", "tag": "p", "r": [5], "a": "rise" },
+        { "k": "unit", "r": [2, 6, 7, 8], "a": "split-left" },
+        { "k": "unit", "r": [3], "a": "split-right" },
+        { "k": "text", "tag": "p", "r": [9], "a": "rise" }
+      ]
+    },
+    {
+      "key": "precision", "id": "precision-before-production", "svg": "P07d_precision_before_production.svg", "title": "Precision before production",
+      "hide": [37, 38],
+      "blocks": [
+        { "k": "text", "tag": "h2", "r": [21], "a": "track" },
+        { "k": "text", "tag": "p", "r": [22], "a": "rise" },
+        { "k": "unit", "r": [1, 13, 18, 20], "a": "rise", "par": 0.03 },
+        { "k": "text", "tag": "p", "r": [23], "a": "rise" },
+        { "k": "group", "tag": "ol", "cls": "rules", "a": "stagger", "deco": [5, 6, 7, 8, 9, 10], "items": [
+          { "k": "text", "tag": "li", "r": [24, 25] }, { "k": "text", "tag": "li", "r": [26, 27] }, { "k": "text", "tag": "li", "r": [28, 29] },
+          { "k": "text", "tag": "li", "r": [30, 31] }, { "k": "text", "tag": "li", "r": [32, 33] } ] },
+        { "k": "unit", "r": [2, 14, 15, 19], "m": { "w": "88%", "align": "center" }, "a": "tilt" },
+        { "k": "text", "tag": "p", "r": [34], "a": "rise" },
+        { "k": "text", "tag": "p", "r": [35], "cls": "caption", "deco": [11, 12], "a": "fade" },
+        { "k": "unit", "r": [3, 16, 17], "m": { "pan": "190%" }, "a": "draw" },
+        { "k": "text", "tag": "p", "r": [36], "a": "rise" }
+      ]
+    },
+    {
+      "key": "campaigns", "id": "brand-campaigns", "svg": "P08a_moda_y_muebles.svg", "title": "Brand campaigns made accessible",
+      "hide": [27, 28],
+      "blocks": [
+        { "k": "text", "tag": "p", "r": [29], "cls": "kicker", "a": "fade" },
+        { "k": "text", "tag": "h2", "r": [17, 18], "a": "title-split" },
+        { "k": "unit", "r": ["g:v7_marco_polaroid_vestido"], "m": { "w": "86%" }, "a": "tilt", "par": 0.03 },
+        { "k": "group", "tag": "ol", "cls": "numbered", "a": "stagger", "items": [
+          { "k": "text", "tag": "li", "r": [19, 21] }, { "k": "text", "tag": "li", "r": [20, 22] } ] },
+        { "k": "unit", "r": [4, 11], "m": { "w": "82%", "align": "end" }, "a": "mask-down", "par": 0.05 },
+        { "k": "unit", "r": [30, 31, 32, 33, 34, 35], "m": { "w": "44%" }, "a": "fade" },
+        { "k": "text", "tag": "h3", "r": [24], "a": "title-right" },
+        { "k": "unit", "r": ["g:v7_tarjeta_papel", 5, 23, "g:v7_marco_polaroid_silla"], "a": "tilt" },
+        { "k": "text", "tag": "p", "r": [25], "a": "rise" },
+        { "k": "unit", "r": [6], "m": { "w": "84%" }, "a": "mask-up" },
+        { "k": "text", "tag": "p", "r": [26], "a": "rise" },
+        { "k": "unit", "r": [36, 37, 38, 39], "m": { "w": "54%" }, "a": "fade" }
+      ]
+    },
+    {
+      "key": "automotive", "id": "commercial-videos", "svg": "P08bA_automotive_VIDEO.svg", "title": "Commercial videos & ads — Cinematic Automotive Storytelling",
+      "hide": [8, 9, 10, 11, 14, 15],
+      "blocks": [
+        { "k": "text", "tag": "h2", "r": [12], "a": "track" },
+        { "k": "unit", "r": [7], "video": { "ref": 7, "name": "automotive" }, "cls": "film-unit", "a": "mask-up" },
+        { "k": "text", "tag": "p", "r": [16, 17], "cls": "dash-head", "a": "fade" },
+        { "k": "text", "tag": "h3", "r": [18], "a": "rise" },
+        { "k": "text", "tag": "p", "r": [13], "a": "rise" },
+        { "k": "text", "tag": "p", "r": [19], "a": "rise" },
+        { "k": "group", "cls": "mscroll", "a": "stagger-left", "items": [
+          { "k": "unit", "r": [2] }, { "k": "unit", "r": [3] }, { "k": "unit", "r": [4, 5, 6] } ] }
+      ]
+    },
+    {
+      "key": "campaign", "id": "concept-to-campaign", "svg": "P08bB_concept_to_campaign_VIDEO.svg", "title": "Commercial videos & ads — From Concept to Campaign",
+      "hide": [3, 4, 5, 6, 13, 14],
+      "blocks": [
+        { "k": "text", "tag": "h2", "r": [11], "a": "track" },
+        { "k": "unit", "r": [2], "video": { "ref": 2, "name": "campaign" }, "cls": "film-unit", "m": { "w": "78%", "align": "center" }, "a": "mask-up" },
+        { "k": "text", "tag": "p", "r": [15, 16, 17], "cls": "dash-head", "a": "fade" },
+        { "k": "text", "tag": "h3", "r": [18], "a": "rise" },
+        { "k": "text", "tag": "p", "r": [12], "a": "rise" },
+        { "k": "text", "tag": "p", "r": [19], "a": "rise" },
+        { "k": "unit", "r": [20, 21, 22, 23, 24, 25, 26, 27], "m": { "w": "66%" }, "a": "fade" },
+        { "k": "group", "cls": "mscroll", "r": [10], "a": "stagger", "items": [
+          { "k": "unit", "r": [7] }, { "k": "unit", "r": [8] }, { "k": "unit", "r": [9] } ] }
+      ]
+    },
+    {
+      "key": "avatars", "id": "realistic-avatars", "svg": "P08c_avatares_y_beauty.svg", "title": "Realistic avatars and beauty close-ups",
+      "hide": [35, 36],
+      "blocks": [
+        { "k": "text", "tag": "p", "r": [37], "cls": "kicker", "a": "fade" },
+        { "k": "text", "tag": "h2", "r": [25], "deco": [11], "a": "track" },
+        { "k": "unit", "r": ["g:v7_marco_telefono_avatar_3"], "m": { "w": "62%", "align": "center" }, "a": "rise", "par": -0.03 },
+        { "k": "group", "cls": "mgrid2", "a": "stagger", "deco": [9, 10], "items": [
+          { "k": "unit", "r": [1] }, { "k": "unit", "r": [2] }, { "k": "unit", "r": [3] }, { "k": "unit", "r": [4] } ] },
+        { "k": "text", "tag": "p", "r": [26, 27], "a": "rise" },
+        { "k": "text", "tag": "h2", "r": [28], "deco": [20, 21], "a": "track" },
+        { "k": "group", "cls": "mgrid2", "a": "stagger", "deco": [22, 23, 24], "items": [
+          { "k": "unit", "r": [29, 5] }, { "k": "unit", "r": [30, 6] }, { "k": "unit", "r": [31, 7] }, { "k": "unit", "r": [32, 8] } ] },
+        { "k": "text", "tag": "p", "r": [33, 34], "a": "rise" }
+      ]
+    },
+    {
+      "key": "product", "id": "product-advertising", "svg": "P09_product_shots_VIDEO.svg", "title": "High-quality product shots and motion design",
+      "hide": [3, 4, 5, 6, 19, 20],
+      "blocks": [
+        { "k": "text", "tag": "p", "r": [17], "cls": "kicker", "a": "fade" },
+        { "k": "text", "tag": "h2", "r": [7, 8], "a": "title" },
+        { "k": "text", "tag": "p", "r": [9], "a": "rise" },
+        { "k": "unit", "r": [2], "video": { "ref": 2, "name": "product" }, "cls": "film-unit", "a": "mask-center" },
+        { "k": "group", "tag": "ol", "cls": "features", "a": "stagger", "items": [
+          { "k": "text", "tag": "li", "r": [18, 13] }, { "k": "text", "tag": "li", "r": [10, 14] },
+          { "k": "text", "tag": "li", "r": [11, 15] }, { "k": "text", "tag": "li", "r": [12, 16] } ] },
+        { "k": "text", "tag": "p", "r": [21, 22], "cls": "dash-head", "a": "fade" },
+        { "k": "text", "tag": "h3", "r": [23], "a": "rise" },
+        { "k": "text", "tag": "p", "r": [24], "a": "rise" },
+        { "k": "text", "tag": "p", "r": [25], "a": "rise" },
+        { "k": "text", "tag": "p", "r": [26], "a": "rise" }
+      ]
+    },
+    {
+      "key": "poetry", "id": "product-poetry", "svg": "P11_flower_shop.svg", "title": "When a product becomes poetry",
+      "hide": [14, 15],
+      "blocks": [
+        { "k": "text", "tag": "p", "r": [12], "a": "rise" },
+        { "k": "unit", "r": [2], "m": { "w": "80%" }, "a": "mask-down", "par": 0.04 },
+        { "k": "unit", "r": ["g:v7_marco_laptop_floristeria"], "a": "rise" },
+        { "k": "text", "tag": "h2", "r": [13], "a": "title-script" },
+        { "k": "group", "cls": "masonry", "a": "stagger", "items": [
+          { "k": "unit", "r": [3] }, { "k": "unit", "r": [5] }, { "k": "unit", "r": [4] }, { "k": "unit", "r": [6] }, { "k": "unit", "r": [7] } ] },
+        { "k": "text", "tag": "p", "r": [16, 17], "cls": "dash-head", "a": "fade" },
+        { "k": "unit", "r": [18, 19, 20, 21], "m": { "w": "38%" }, "a": "fade" }
+      ]
+    },
+    {
+      "key": "atmosphere", "id": "atmosphere-and-interiors", "svg": "P13a_atmosfera_interiores.svg", "title": "Atmosphere and interiors",
+      "hide": [9, 10],
+      "blocks": [
+        { "k": "text", "tag": "p", "r": [11], "cls": "kicker", "a": "fade" },
+        { "k": "text", "tag": "h2", "r": [7], "a": "track" },
+        { "k": "text", "tag": "p", "r": [8], "a": "rise" },
+        { "k": "group", "cls": "mscroll tall", "a": "blinds", "items": [
+          { "k": "unit", "r": [2] }, { "k": "unit", "r": [3] }, { "k": "unit", "r": [4] }, { "k": "unit", "r": [5] }, { "k": "unit", "r": [6] } ] }
+      ]
+    },
+    {
+      "key": "boards", "id": "concept-boards", "svg": "P13b_concept_boards.svg", "title": "Concept boards",
+      "hide": [11, 12],
+      "tones": [[0, 395, "dark"], [395, 1473, "light"]],
+      "blocks": [
+        { "k": "unit", "r": [2], "m": { "bleed": true }, "a": "fade", "parImg": 0.06 },
+        { "k": "text", "tag": "p", "r": [7], "a": "rise" },
+        { "k": "text", "tag": "p", "r": [8], "a": "rise" },
+        { "k": "text", "tag": "h2", "r": [9], "a": "track" },
+        { "k": "text", "tag": "p", "r": [10], "a": "rise" },
+        { "k": "group", "cls": "masonry", "a": "stagger", "items": [
+          { "k": "unit", "r": [3] }, { "k": "unit", "r": [4] }, { "k": "unit", "r": [5] }, { "k": "unit", "r": [6] } ] }
+      ]
+    },
+    {
+      "key": "editorial", "id": "editorial-characters", "svg": "P13c_editorial_characters.svg", "title": "Editorial characters and bold styles",
+      "hide": [13, 14],
+      "blocks": [
+        { "k": "text", "tag": "h2", "r": [9], "a": "rise" },
+        { "k": "text", "tag": "p", "r": [10], "a": "rise" },
+        { "k": "unit", "r": [6, 7, 8], "m": { "w": "86%", "align": "end" }, "a": "arch" },
+        { "k": "unit", "r": [3, 4], "m": { "w": "70%" }, "a": "float" },
+        { "k": "text", "tag": "p", "r": [11], "a": "rise" },
+        { "k": "text", "tag": "p", "r": [12], "a": "rise" },
+        { "k": "unit", "r": [2, 5], "m": { "w": "70%", "align": "end" }, "a": "float" }
+      ]
+    },
+    {
+      "key": "visuals", "id": "ai-powered-visuals", "svg": "P13d_ai_powered_visuals.svg", "title": "AI-powered visuals are more than images",
+      "hide": [13, 14],
+      "blocks": [
+        { "k": "group", "cls": "mgrid2", "a": "stagger-left", "items": [
+          { "k": "unit", "r": [2] }, { "k": "unit", "r": [3] }, { "k": "unit", "r": [4] }, { "k": "unit", "r": [5] } ] },
+        { "k": "text", "tag": "h2", "r": [10], "a": "track" },
+        { "k": "text", "tag": "p", "r": [11], "a": "rise" },
+        { "k": "text", "tag": "p", "r": [12], "a": "rise" },
+        { "k": "unit", "r": ["g:v7_sobre_rosa"], "m": { "w": "82%", "align": "center" }, "a": "envelope", "par": -0.04 }
+      ]
+    },
+    {
+      "key": "process", "id": "how-we-work", "svg": "P13e_pasos_de_trabajo.svg", "title": "How we work together",
+      "hide": [21, 22],
+      "blocks": [
+        { "k": "text", "tag": "h2", "r": [6], "a": "title" },
+        { "k": "text", "tag": "p", "r": [23], "a": "rise" },
+        { "k": "group", "tag": "ol", "cls": "steps", "a": "stagger", "items": [
+          { "k": "text", "tag": "li", "r": [7, 8] }, { "k": "text", "tag": "li", "r": [9, 10] }, { "k": "text", "tag": "li", "r": [11, 12] },
+          { "k": "text", "tag": "li", "r": [13, 14] }, { "k": "text", "tag": "li", "r": [15, 16] }, { "k": "text", "tag": "li", "r": [17, 18] },
+          { "k": "text", "tag": "li", "r": [19, 20] } ] },
+        { "k": "unit", "r": [2, 3, 4, 5], "m": { "w": "58%", "align": "end" }, "a": "venn" }
+      ]
+    },
+    {
+      "key": "contact", "id": "contact", "svg": "P14_contacto.svg", "title": "Let's tell your story",
+      "hide": [13, 14],
+      "blocks": [
+        { "k": "text", "tag": "p", "r": [7], "a": "rise" },
+        { "k": "text", "tag": "nav", "cls": "inline-nav", "label": "Sections", "a": "fade",
+          "r": [{ "r": 8, "href": "#about-me" }, { "r": 9, "href": "#values" }, { "r": 10, "href": "#services" }, { "r": 11, "href": "#contact", "current": true }, 5] },
+        { "k": "text", "tag": "h2", "r": [{ "r": 2, "deco": true }, 3, 12], "a": "story" },
+        { "k": "link", "r": [15, 16], "href": "mailto:danna.28.olarte@gmail.com", "text": "Write me at: danna.28.olarte@gmail.com", "cls": "cta", "a": "rise" },
+        { "k": "unit", "r": [4], "m": { "w": "62%" }, "a": "rise-photo" }
+      ]
+    }
+  ]
+}

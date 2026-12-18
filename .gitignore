@@ -1,0 +1,23 @@
+# Dependencies of the build tools (reinstall with: cd tools; npm install)
+node_modules/
+
+# Environment files and credentials
+.env
+.env.*
+*.pem
+*.key
+*.p12
+.npmrc
+
+# Hosting CLIs' local state
+.vercel/
+.netlify/
+
+# Logs, temporary and system files
+*.log
+*.tmp
+*.bak
+.cache/
+.DS_Store
+Thumbs.db
+desktop.ini
