@@ -69,6 +69,23 @@
     setTimeout(settle, 2500);
   });
 
+  // Opening an address with a section in it (…/#contact): the browser jumps there before the
+  // typefaces arrive, and on phones the text above then re-flows. Land on the section again once
+  // everything has loaded, unless the reader has started scrolling.
+  const landing = location.hash && document.getElementById(decodeURIComponent(location.hash.slice(1)));
+  if (landing) {
+    let moved = false;
+    const stop = () => { moved = true; };
+    ['wheel', 'touchstart', 'keydown'].forEach((t) => addEventListener(t, stop, { once: true, passive: true }));
+    const land = () => {
+      if (moved) return;
+      const off = landing.getBoundingClientRect().top;
+      if (Math.abs(off) > 2) scrollBy({ top: off, behavior: 'instant' });
+    };
+    const ready = () => document.fonts.ready.then(() => requestAnimationFrame(land));
+    if (document.readyState === 'complete') ready(); else addEventListener('load', ready, { once: true });
+  }
+
   // every element that declares the tone of what lies beneath the bar
   const toned = $$('main [data-tone]');
   const targets = navLinks.map((a) => document.getElementById(a.getAttribute('href').slice(1)));
